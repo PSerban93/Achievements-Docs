@@ -242,7 +242,9 @@
             </a>
             <a class="card card-link" href="#xbox-360-recomp">
               <h3>Xbox 360 Recomp</h3>
-              <p>Supported recompilations, native ports, saves, and profiles.</p>
+              <p>
+                Supported recompilations, native ports, saves, and profiles.
+              </p>
               <span class="card-cta">Jump to section</span>
             </a>
             <a class="card card-link" href="#ps3-recomp">
@@ -255,7 +257,9 @@
             </a>
             <a class="card card-link" href="#ps4-recomp">
               <h3>PS4 Recomp</h3>
-              <p>Local trophy data and launcher log monitoring for PS4 ports.</p>
+              <p>
+                Local trophy data and launcher log monitoring for PS4 ports.
+              </p>
               <span class="card-cta">Jump to section</span>
             </a>
           </div>
@@ -613,7 +617,7 @@
               <li>
                 Download and extract
                 <a
-                  href="https://pixeldrain.com/u/WaJAGkkM"
+                  href="https://pixeldrain.com/u/rsjV9edR"
                   target="_blank"
                   rel="noopener noreferrer"
                   ><code>generate_emu_config</code></a
@@ -705,15 +709,16 @@ password</code></pre>
                   rel="noopener noreferrer"
                   >CS.RIN page</a
                 >
-                provides additional files and more information. Extract the
-                ZIP into a separate working folder.
+                provides additional files and more information. Extract the ZIP
+                into a separate working folder.
               </li>
               <li>
                 For Steam and Ubisoft, create
-                <code>%SystemDrive%\steamcmd\_AchievementEnabler\dummy_account.txt</code>.
-                Put the username of a throwaway Steam account on the first line
-                and its password on the second line. EA, Epic, and GOG do not
-                require this file.
+                <code
+                  >%SystemDrive%\steamcmd\_AchievementEnabler\dummy_account.txt</code
+                >. Put the username of a throwaway Steam account on the first
+                line and its password on the second line. EA, Epic, and GOG do
+                not require this file.
               </li>
               <li>
                 Keep a backup of the extracted release. The setup removes its
@@ -767,8 +772,8 @@ password</code></pre>
                       <code>uplay_r*_loader.dll</code> file.
                     </td>
                     <td>
-                      Requires the matching Uplay R1 or R2 adapter pack from
-                      the current release and a throwaway Steam account. It
+                      Requires the matching Uplay R1 or R2 adapter pack from the
+                      current release and a throwaway Steam account. It
                       generates <code>achievements_schema.json</code>, backs up
                       the existing files, and patches the matching INI.
                     </td>
@@ -824,9 +829,9 @@ password</code></pre>
             <h3>How the unified setup works</h3>
             <ul class="clean-list">
               <li>
-                The script detects the appropriate adapter from platform DLLs
-                or marker files in the game folder. Steam ColdClient is used as
-                the fallback when no other adapter is detected.
+                The script detects the appropriate adapter from platform DLLs or
+                marker files in the game folder. Steam ColdClient is used as the
+                fallback when no other adapter is detected.
               </li>
               <li>
                 Steam, Ubisoft, and EA need additional adapter files. Use the
@@ -878,7 +883,7 @@ password</code></pre>
               <li>
                 Extract Uplay.rar and copy the Uplay folder into the
                 <a
-                  href="https://pixeldrain.com/u/8SpYjB6w"
+                  href="https://pixeldrain.com/u/rsjV9edR"
                   target="_blank"
                   rel="noopener noreferrer"
                   ><code>generate_emu_config</code></a
@@ -1055,8 +1060,8 @@ Achievement_4 = Only You - Successfully complete the First Trial (Solo Campaign 
               </li>
               <li>
                 Open <strong>Settings - Folders</strong> and manually add
-                <code>%USERPROFILE%\Documents\RUNE\Ubisoft Connect</code> or
-                its <code>achievements</code> subfolder.
+                <code>%USERPROFILE%\Documents\RUNE\Ubisoft Connect</code> or its
+                <code>achievements</code> subfolder.
               </li>
               <li>
                 Confirm that the achievement file follows this structure:
@@ -1430,9 +1435,8 @@ start /b "Alan Wake 2" "AlanWake2.exe" -AUTH_LOGIN=unused -AUTH_PASSWORD=cdcdcdc
               <li>
                 In <strong>Settings - Folders</strong>, add the installed game
                 folder containing <code>Link's Awakening DX HD.exe</code>,
-                <code>Data\Languages</code>, and
-                <code>Data\Achievements</code>. The patcher or launcher folder
-                alone is not sufficient.
+                <code>Data\Languages</code>, and <code>Data\Achievements</code>.
+                The patcher or launcher folder alone is not sufficient.
               </li>
               <li>
                 Use <strong>Rescan</strong> if generation does not start. A
@@ -1532,8 +1536,8 @@ start /b "Alan Wake 2" "AlanWake2.exe" -AUTH_LOGIN=unused -AUTH_PASSWORD=cdcdcdc
                     <td>
                       Folder containing <code>midnightclubla.exe</code>,
                       <code>mcla.exe</code>, or <code>larecomp.exe</code>. If it
-                      is under <code>out\build</code>, add the parent installation
-                      containing that directory and the game data.
+                      is under <code>out\build</code>, add the parent
+                      installation containing that directory and the game data.
                     </td>
                   </tr>
                   <tr>
@@ -1552,9 +1556,7 @@ start /b "Alan Wake 2" "AlanWake2.exe" -AUTH_LOGIN=unused -AUTH_PASSWORD=cdcdcdc
                   </tr>
                   <tr>
                     <td>Gears of War 2 Hollow</td>
-                    <td>
-                      Folder containing <code>GearGame\SaveData</code>.
-                    </td>
+                    <td>Folder containing <code>GearGame\SaveData</code>.</td>
                   </tr>
                   <tr>
                     <td>Unleashed Recompiled</td>
@@ -1636,8 +1638,8 @@ start /b "Alan Wake 2" "AlanWake2.exe" -AUTH_LOGIN=unused -AUTH_PASSWORD=cdcdcdc
             <ul class="clean-list">
               <li>
                 Use a build that persists achievement unlocks. Skate3Recomp
-                v2.0.2 can import its list, but cannot produce live notifications
-                because unlocks are not saved.
+                v2.0.2 can import its list, but cannot produce live
+                notifications because unlocks are not saved.
               </li>
               <li>
                 A config can be generated before the first unlock. If its source
@@ -1650,13 +1652,13 @@ start /b "Alan Wake 2" "AlanWake2.exe" -AUTH_LOGIN=unused -AUTH_PASSWORD=cdcdcdc
               </li>
               <li>
                 ReXGlue ports use
-                <code>achievements\&lt;TitleID&gt;.toml</code> in the game's save
-                location. The file may appear only after an unlock.
+                <code>achievements\&lt;TitleID&gt;.toml</code> in the game's
+                save location. The file may appear only after an unlock.
               </li>
               <li>
-                A missing or invalid <code>renut.cfg</code> leaves reNut pending.
-                Complete its path wizard and rescan. Fable II always uses its
-                local <code>saves</code> folder.
+                A missing or invalid <code>renut.cfg</code> leaves reNut
+                pending. Complete its path wizard and rescan. Fable II always
+                uses its local <code>saves</code> folder.
               </li>
               <li>
                 Existing achievements are imported silently and each profile
@@ -1766,8 +1768,8 @@ start /b "Alan Wake 2" "AlanWake2.exe" -AUTH_LOGIN=unused -AUTH_PASSWORD=cdcdcdc
             <ul class="clean-list">
               <li>
                 Native Bronze, Silver, and Gold grades are preserved. Native
-                Platinum trophies use the dedicated Platinum notification;
-                lists without Platinum use generic completion at 100%.
+                Platinum trophies use the dedicated Platinum notification; lists
+                without Platinum use generic completion at 100%.
               </li>
               <li>
                 Trophy lists and original icons are imported from the original
@@ -1937,7 +1939,8 @@ start /b "Alan Wake 2" "AlanWake2.exe" -AUTH_LOGIN=unused -AUTH_PASSWORD=cdcdcdc
               <li>
                 Each game has one config per emulator installation, including
                 additional trophy sets. Progress is kept separately for each
-                KytyPS5 user and follows the active game or global emulator user.
+                KytyPS5 user and follows the active game or global emulator
+                user.
               </li>
               <li>
                 Existing trophies are imported silently. Notifications are
